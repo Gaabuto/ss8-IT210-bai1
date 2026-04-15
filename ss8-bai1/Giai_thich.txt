@@ -1,0 +1,1 @@
+ Lỗi thứ 1 ở khai báo để NotNull với String nên nó vẫn cho phép khoảng trống, Lỗi thứ 2 ở PostMapping không @Valid để kiểm tra hết bài
